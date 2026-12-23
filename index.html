@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10131d">
+<meta name="description" content="Free, private browser-based voice effects studio.">
+<link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./styles.css">
+<title>VoiceShift — Voice Effects</title>
+</head>
+<body>
+<main class="shell">
+  <header><div class="eyebrow">PRIVATE · ON-DEVICE AUDIO</div><h1>VoiceShift</h1><p>Try a different sound. Keep control of your mic.</p></header>
+  <section class="card mic-card">
+    <div class="topline"><span class="eyebrow">MICROPHONE</span><span id="status" class="status">OFF</span></div>
+    <div class="meter-wrap"><div class="meter"><div id="meterFill"></div></div><span id="level">0%</span></div>
+    <div class="buttons">
+      <button id="startBtn" class="primary">Start microphone</button>
+      <button id="stopBtn" disabled>Stop</button>
+    </div>
+    <label class="monitor"><input id="monitorToggle" type="checkbox"> Hear processed voice (use headphones)</label>
+    <p id="message" class="message" aria-live="polite">Tap Start microphone and allow access.</p>
+  </section>
+  <section>
+    <div class="section-title">Choose an effect</div>
+    <div class="presets">
+      <button class="preset selected" data-preset="natural"><b>Natural</b><small>Clean monitor</small></button>
+      <button class="preset" data-preset="radio"><b>Radio</b><small>Band-limited tone</small></button>
+      <button class="preset" data-preset="telephone"><b>Telephone</b><small>Classic narrow sound</small></button>
+      <button class="preset" data-preset="robot"><b>Robot</b><small>Metallic modulation</small></button>
+      <button class="preset" data-preset="deep"><b>Deep tone</b><small>Lower tonal colour</small></button>
+      <button class="preset" data-preset="bright"><b>Bright tone</b><small>Higher tonal colour</small></button>
+    </div>
+  </section>
+  <section class="card">
+    <div class="section-title">Effect intensity</div>
+    <div class="range-head"><label for="intensity">Strength</label><output id="intensityValue">50%</output></div>
+    <input id="intensity" type="range" min="0" max="100" value="50">
+    <p class="hint">Intensity changes the selected filter or modulation. Deep and Bright change tone colour; they do not yet perform true pitch shifting.</p>
+  </section>
+  <section class="card note">
+    <b>Compatibility note</b>
+    <p>This app processes your microphone inside Safari and plays the result locally. It does not replace the microphone used by WhatsApp, Instagram, Messenger or other third-party calls. Call routing requires separate native platform support and device testing.</p>
+  </section>
+  <footer>VoiceShift prototype · No account · No voice uploads · No paid API</footer>
+</main>
+<script src="./app.js"></script>
+</body></html>
