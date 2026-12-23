@@ -1,0 +1,9 @@
+{
+  "name": "VoiceShift Voice Effects",
+  "short_name": "VoiceShift",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10131d",
+  "theme_color": "#10131d",
+  "description": "Private on-device voice effects studio."
+}
